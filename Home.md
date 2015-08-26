@@ -6,7 +6,7 @@ Pio.io is a project to create a social media platform built on ipfs.
 
 IPFS is a file system, so we should write files. 
 
-Each 'blog' or channel can be a directory with a series of files in it, both posts and attachments.
+Each 'blog' or channel can be a directory with a series of files in it, both posts and attachments. 
 
 Render the UI in html and react
 
@@ -29,4 +29,20 @@ File system:
    * Need to find out if extra info can be attached to the file.
 * attachments
    * directory of files
+* themes
+  * some system where users can pick a visual theme from a list.... some way to create and push out themes.
+  * html/css/templates
 
+
+## Big Problems
+
+### How to structure the posts
+
+
+### Single user across multiple devices
+
+
+### Reader / follower tool to get a timeline view of other's posts
+
+
+### Bundling the app and the build pipeline
