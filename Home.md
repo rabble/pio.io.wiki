@@ -42,6 +42,8 @@ The simplest thing is to just make them raw html files. Or markdown / html proba
 
 ### Single user across multiple devices
 
+How do we make it so multiple ipfs nodes (clients / apps) can write to the same directory. How does ipfs manage this? How can it work? a single user needs to be able to use app running on multiple devices so we need to be able to share writing to a node / directory of content. Still big questions about how permissions and the like works. 
+
 
 ### Reader / follower tool to get a timeline view of other's posts
 
