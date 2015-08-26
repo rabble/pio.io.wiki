@@ -38,6 +38,7 @@ File system:
 
 ### How to structure the posts
 
+The simplest thing is to just make them raw html files. Or markdown / html probably saving both versions. We'll need a viewer for consuming, which can pull in a list of posts and the like. 
 
 ### Single user across multiple devices
 
@@ -46,3 +47,7 @@ File system:
 
 
 ### Bundling the app and the build pipeline
+
+### Server side processing
+
+It occurs to me that just because the clients are running as nodes, doesn't mean there can't be server notes which pull in data from clients over ipfs, modify it, like construct timelines and the like, then push data back out. This could also be used for pushing to notification services to bring users back in. 
